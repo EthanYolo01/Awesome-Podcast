@@ -405,6 +405,7 @@
 - Use a **one-pager media kit** with download stats, audience demographics, and rates
 - Industry CPM benchmarks: Pre-roll (~15s): **$15–$25 CPM** | Mid-roll (~60s): **$25–$40 CPM** | Post-roll (~30s): **$10–$18 CPM**
 - Host-read mid-rolls consistently outperform dynamically inserted ads by 3–5×
+- For flat fees, divide the package price by the number of placements. Compare that figure with [published B2B podcast asking prices](https://b2binfluencer.marketing/research/sponsorship-prices/). Actual deals may differ.
 - Tools like **Sponsorgap** reveal what other shows in your niche charge
 
 ---
